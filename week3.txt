@@ -1,0 +1,26 @@
+WEEK 3 – MACHINE LEARNING
+
+Day 1: Linear Regression
+- Implemented Linear Regression, Ridge and Lasso.
+- Evaluated models using MSE, RMSE, MAE and R².
+- Generated predicted vs actual and residual plots.
+
+Day 2: Logistic Regression
+- Implemented Logistic Regression.
+- Evaluated classification accuracy and confusion matrix.
+
+Day 3: Decision Trees and Random Forests
+- Implemented Decision Tree and Random Forest classifiers.
+- Compared model accuracy.
+
+Day 4: SVM and KNN
+- Implemented Support Vector Machine and K-Nearest Neighbors.
+- Compared classification performance.
+
+Day 5: Hyperparameter Tuning
+- Implemented GridSearchCV and RandomizedSearchCV.
+- Identified the best model parameters.
+
+Tools Used: Python, Pandas, NumPy, Matplotlib and Scikit-Learn.
+
+Status: Week 3 practical implementation completed.
